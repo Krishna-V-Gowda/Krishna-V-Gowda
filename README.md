@@ -7,7 +7,8 @@
 <a href="mailto:kris7090779999@gmail.com"><img src="assets/btn-email.svg" alt="Email me" height="40"></a>
 </p>
 
-**Second Prize (State Level), CAG–ICSSR Research Article Competition 2026** for *“Alignment is not realignment: a post-audit test of KKRDB’s geographic need responsiveness”*.
+**Second Prize (State Level), CAG–ICSSR Research Article Competition 2026** for *“Alignment is not realignment: a post-audit test of KKRDB’s geographic need responsiveness”*.<br>
+**EF SET English Certificate: C2 Proficient (82/100)**, the highest CEFR level.
 
 I build software that can prove its own results, and I put the proof where you can run it yourself. On my portfolio your browser re-checks a signed, Bitcoin-timestamped forecast record, and every project below has a live panel running on its real data.
 
