@@ -16,7 +16,7 @@ I build software that can prove its own results, and I put the proof where you c
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://krishna-v-gowda.github.io/systems/proofloom.html"><img src="assets/cards/proofloom.png" alt="Proofloom: close the cash, keep the proof" width="100%"></a><br><b><a href="https://github.com/Krishna-V-Gowda/proofloom">Proofloom</a></b>: refuses to close books that are 137 paise short.</td>
+<td width="50%" valign="top"><a href="https://krishna-v-gowda.github.io/systems/proofloom.html"><img src="assets/cards/proofloom.png" alt="Proofloom: close the cash, keep the proof" width="100%"></a><br><b><a href="https://github.com/Krishna-V-Gowda/proofloom">Proofloom</a></b>: refuses to close books that are 137 paise short. <a href="https://youtu.be/AHW604cG4ik">Watch the demo</a>.</td>
 <td width="50%" valign="top"><a href="https://krishna-v-gowda.github.io/systems/marketreplay.html"><img src="assets/cards/marketreplay.png" alt="MarketReplay: reconstruct the market state, prove the state" width="100%"></a><br><b><a href="https://github.com/Krishna-V-Gowda/MarketReplay">MarketReplay</a></b>: rebuilds an exchange's order book in C++20, matched byte for byte by a second implementation.</td>
 </tr>
 <tr>
